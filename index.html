@@ -277,8 +277,23 @@ layout: none
       flex-wrap: wrap;
     }
 
-    .entry-links a,
-    .entry-links span {
+    .entry-keywords,
+    .entry-citations {
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+
+    .entry-citations {
+      display: block;
+    }
+
+    #research .entry-title a {
+      text-decoration: underline;
+      text-decoration-color: #bfdbfe;
+      text-underline-offset: 3px;
+    }
+
+    .entry-links a {
       font-size: 0.78rem;
       font-weight: 500;
       color: var(--accent);
@@ -388,6 +403,11 @@ layout: none
       .entry-date {
         min-width: unset;
       }
+
+      .entry-citations {
+        display: inline;
+        margin-left: 8px;
+      }
     }
   </style>
 </head>
@@ -452,17 +472,12 @@ layout: none
                   <a href="https://arxiv.org/abs/2605.09364" target="_blank">MSPR: Multi-scale Predictive Representations
                     for Goal-conditioned Reinforcement Learning</a>
                   <span class="badge">ICLR 2027</span>
+                  <span class="badge">ICLR WM Workshop 2026</span>
                 </div>
                 <div class="entry-authors">
                   <span class="author-me">Valliappan CA</span>, S Rajeswar, P Mazzaglia, D Meger
-                  · <em>Accepted · Earlier version at ICLR WM Workshop 2026</em>
                 </div>
-                <div class="entry-links">
-                  <a href="https://arxiv.org/abs/2605.09364" target="_blank">paper</a>
-                  <a href="https://arxiv.org/pdf/2605.09364" target="_blank">pdf</a>
-                  <span>Goal-conditioned RL</span>
-                  <span>Representation Learning</span>
-                </div>
+                <div class="entry-keywords">Keywords: Goal-conditioned RL, Representation Learning</div>
               </div>
             </li>
 
@@ -475,12 +490,8 @@ layout: none
                 </div>
                 <div class="entry-authors">
                   Z Wang, <span class="author-me">Valliappan CA</span>, E Meriaux, G Dudek, D Meger
-                  · <em>Accepted</em>
                 </div>
-                <div class="entry-links">
-                  <span>Multi-Agent RL</span>
-                  <span>World Models</span>
-                </div>
+                <div class="entry-keywords">Keywords: Multi-Agent RL, World Models</div>
               </div>
             </li>
 
@@ -489,16 +500,12 @@ layout: none
               <div class="entry-body">
                 <div class="entry-title">
                   How Should Robots Use and Learn from Language Corrections?
-                  <span class="badge">CoRL Workshop 2026</span>
+                  <span class="badge">CoRL 2026 Workshop</span>
                 </div>
                 <div class="entry-authors">
                   J Shi, S Wen, <span class="author-me">Valliappan CA</span>, D Meger
-                  · <em>Workshop on Learning from Corrections and Interventions</em>
                 </div>
-                <div class="entry-links">
-                  <span>Interactive Imitation Learning</span>
-                  <span>Language Corrections</span>
-                </div>
+                <div class="entry-keywords">Keywords: Interactive Imitation Learning, Language Corrections</div>
               </div>
             </li>
 
@@ -512,14 +519,8 @@ layout: none
                 </div>
                 <div class="entry-authors">
                   <span class="author-me">Valliappan CA</span>, V Martineau, J Romoff, D Meger
-                  · <em>arXiv preprint, 2026</em>
                 </div>
-                <div class="entry-links">
-                  <a href="https://arxiv.org/abs/2605.13918" target="_blank">paper</a>
-                  <a href="https://arxiv.org/pdf/2605.13918" target="_blank">pdf</a>
-                  <span>LLM Agents</span>
-                  <span>Game Testing</span>
-                </div>
+                <div class="entry-keywords">Keywords: LLM Agents, Game Testing</div>
               </div>
             </li>
 
@@ -534,163 +535,130 @@ layout: none
                 <div class="entry-title">
                   <a href="https://ieeexplore.ieee.org/abstract/document/10333201/" target="_blank">Learning
                     Computational Efficient Bots with Costly Features</a>
+                  <span class="badge">IEEE CoG 2023</span>
                 </div>
                 <div class="entry-authors">
                   A Kobanda, <span class="author-me">Valliappan CA</span>, J Romoff, L Denoyer
-                  · <em>IEEE Conference on Games (CoG), 2023</em>
                 </div>
-                <div class="entry-links">
-                  <a href="https://ieeexplore.ieee.org/abstract/document/10333201/" target="_blank">paper</a>
-                  <a href="https://arxiv.org/pdf/2308.09629" target="_blank">pdf</a>
-                  <span>Reinforcement Learning</span>
-                  <span>Game AI</span>
-                </div>
+                <div class="entry-keywords">Keywords: Reinforcement Learning, Game AI</div>
               </div>
             </li>
 
             <li class="entry-item">
-              <span class="entry-date">2019</span>
+              <span class="entry-date">2019<span class="entry-citations">28 citations</span></span>
               <div class="entry-body">
                 <div class="entry-title">
                   <a href="https://ieeexplore.ieee.org/document/8683385" target="_blank">An Improved Air Tissue Boundary
                     Segmentation Technique for Real-Time MRI Video using SegNet</a>
+                  <span class="badge">ICASSP 2019</span>
                 </div>
                 <div class="entry-authors">
                   <span class="author-me">Valliappan CA</span>, A Kumar, R Mannem, GR Karthik, PK Ghosh
-                  · <em>ICASSP 2019 · 28 citations</em>
                 </div>
-                <div class="entry-links">
-                  <a href="https://ieeexplore.ieee.org/document/8683385" target="_blank">paper</a>
-                  <span>Medical Imaging</span>
-                  <span>Segmentation</span>
-                </div>
+                <div class="entry-keywords">Keywords: Medical Imaging, Segmentation</div>
               </div>
             </li>
 
             <li class="entry-item">
-              <span class="entry-date">2019</span>
+              <span class="entry-date">2019<span class="entry-citations">11 citations</span></span>
               <div class="entry-body">
                 <div class="entry-title">
                   A SegNet Based Image Enhancement Technique for Air-Tissue Boundary Segmentation in Real-Time MRI Video
+                  <span class="badge">NCC 2019</span>
                 </div>
                 <div class="entry-authors">
                   R Mannem, <span class="author-me">Valliappan CA</span>, PK Ghosh
-                  · <em>NCC 2019 · 11 citations</em>
                 </div>
-                <div class="entry-links">
-                  <span>Medical Imaging</span>
-                  <span>Segmentation</span>
-                </div>
+                <div class="entry-keywords">Keywords: Medical Imaging, Segmentation</div>
               </div>
             </li>
 
             <li class="entry-item">
-              <span class="entry-date">2018</span>
+              <span class="entry-date">2018<span class="entry-citations">31 citations</span></span>
               <div class="entry-body">
                 <div class="entry-title">
                   Air-Tissue Boundary Segmentation in Real-Time MRI Video using Semantic Segmentation with Fully
                   Convolutional Networks
+                  <span class="badge">Interspeech 2018</span>
                 </div>
                 <div class="entry-authors">
                   <span class="author-me">Valliappan CA</span>, R Mannem, PK Ghosh
-                  · <em>Interspeech 2018 · 31 citations</em>
                 </div>
-                <div class="entry-links">
-                  <span>Medical Imaging</span>
-                  <span>Segmentation</span>
-                </div>
+                <div class="entry-keywords">Keywords: Medical Imaging, Segmentation</div>
               </div>
             </li>
 
             <li class="entry-item">
-              <span class="entry-date">2018</span>
+              <span class="entry-date">2018<span class="entry-citations">39 citations</span></span>
               <div class="entry-body">
                 <div class="entry-title">
                   <a href="https://www.sciencedirect.com/science/article/pii/S0045790617311096"
                     target="_blank">Time-Frequency Based Feature Extraction for the Analysis of Vibroarthographic
                     Signals</a>
+                  <span class="badge">Computers &amp; Electrical Engineering 2018</span>
                 </div>
                 <div class="entry-authors">
                   S Nalband, <span class="author-me">Valliappan CA</span>, AA Prince, A Agrawal
-                  · <em>Computers &amp; Electrical Engineering, 2018 · 39 citations</em>
                 </div>
-                <div class="entry-links">
-                  <a href="https://www.sciencedirect.com/science/article/pii/S0045790617311096"
-                    target="_blank">paper</a>
-                  <span>Signal Processing</span>
-                  <span>Biomedical</span>
-                </div>
+                <div class="entry-keywords">Keywords: Signal Processing, Biomedical</div>
               </div>
             </li>
 
             <li class="entry-item">
-              <span class="entry-date">2018</span>
+              <span class="entry-date">2018<span class="entry-citations">2 citations</span></span>
               <div class="entry-body">
                 <div class="entry-title">
                   Classification of Story-Telling and Poem Recitation using Head Gesture of the Talker
+                  <span class="badge">SPCOM 2018</span>
                 </div>
                 <div class="entry-authors">
                   <span class="author-me">Valliappan CA</span>, A Das, PK Ghosh
-                  · <em>SPCOM 2018 · 2 citations</em>
                 </div>
-                <div class="entry-links">
-                  <span>Speech Processing</span>
-                  <span>Gesture Recognition</span>
-                </div>
+                <div class="entry-keywords">Keywords: Speech Processing, Gesture Recognition</div>
               </div>
             </li>
 
             <li class="entry-item">
-              <span class="entry-date">2017</span>
+              <span class="entry-date">2017<span class="entry-citations">63 citations</span></span>
               <div class="entry-body">
                 <div class="entry-title">
                   <a href="https://ieeexplore.ieee.org/document/8037683" target="_blank">EEG-based Classification of
                     Bilingual Unspoken Speech using ANN</a>
+                  <span class="badge">IEEE EMBC 2017</span>
                 </div>
                 <div class="entry-authors">
                   A Balaji, A Haldar, K Patil, TS Ruthvik, <span class="author-me">Valliappan CA</span>, M Jartarkar, V
                   Baths
-                  · <em>IEEE EMBC 2017 · 63 citations</em>
                 </div>
-                <div class="entry-links">
-                  <a href="https://ieeexplore.ieee.org/document/8037683" target="_blank">paper</a>
-                  <span>EEG</span>
-                  <span>BCI</span>
-                </div>
+                <div class="entry-keywords">Keywords: EEG, BCI</div>
               </div>
             </li>
 
             <li class="entry-item">
-              <span class="entry-date">2017</span>
+              <span class="entry-date">2017<span class="entry-citations">9 citations</span></span>
               <div class="entry-body">
                 <div class="entry-title">
                   Feature Extraction and Classification of Knee Joint Disorders using Hilbert Huang Transform
+                  <span class="badge">ECTI-CON 2017</span>
                 </div>
                 <div class="entry-authors">
                   S Nalband, <span class="author-me">Valliappan CA</span>, RGAA Prince, A Agrawal
-                  · <em>ECTI-CON 2017 · 9 citations</em>
                 </div>
-                <div class="entry-links">
-                  <span>Signal Processing</span>
-                  <span>Biomedical</span>
-                </div>
+                <div class="entry-keywords">Keywords: Signal Processing, Biomedical</div>
               </div>
             </li>
 
             <li class="entry-item">
-              <span class="entry-date">2016</span>
+              <span class="entry-date">2016<span class="entry-citations">17 citations</span></span>
               <div class="entry-body">
                 <div class="entry-title">
                   A Portable Real-Time ECG Device for Arrhythmia Detection using Raspberry Pi
+                  <span class="badge">MobiHealth 2016</span>
                 </div>
                 <div class="entry-authors">
                   <span class="author-me">Valliappan CA</span>, A Balaji, SR Thandayam, P Dhingra, V Baths
-                  · <em>MobiHealth 2016 · 17 citations</em>
                 </div>
-                <div class="entry-links">
-                  <span>ECG</span>
-                  <span>Embedded Systems</span>
-                </div>
+                <div class="entry-keywords">Keywords: ECG, Embedded Systems</div>
               </div>
             </li>
 
